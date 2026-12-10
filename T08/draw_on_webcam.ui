@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+<class>MainWindow</class>
+<widget class="QMainWindow" name="MainWindow">
+<property name="windowTitle"><string>T08 - Draw on webcam with a coloured object</string></property>
+<widget class="QWidget" name="centralWidget">
+<layout class="QHBoxLayout" name="layoutMain"><item alignment="Qt::AlignTop">
+<widget class="QLabel" name="labelResult">
+<property name="minimumSize"><size><width>640</width><height>480</height></size></property>
+<property name="maximumSize"><size><width>640</width><height>480</height></size></property>
+<property name="styleSheet"><string>background: #202020; color: white;</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+</widget>
+</item><item>
+<layout class="QVBoxLayout" name="layoutControls"><item>
+<layout class="QHBoxLayout" name="layoutButtons"><item>
+<widget class="QPushButton" name="btnOpen">
+<property name="text"><string>Open Webcam</string></property>
+</widget>
+</item><item>
+<widget class="QCheckBox" name="checkWriting">
+<property name="text"><string>Writing enabled</string></property>
+</widget>
+</item><item>
+<widget class="QPushButton" name="btnDelete">
+<property name="text"><string>Delete Lines</string></property>
+</widget>
+</item></layout>
+</item><item alignment="Qt::AlignHCenter">
+<widget class="QLabel" name="labelCamera">
+<property name="minimumSize"><size><width>320</width><height>240</height></size></property>
+<property name="maximumSize"><size><width>320</width><height>240</height></size></property>
+<property name="styleSheet"><string>background: #202020; color: white;</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+</widget>
+</item><item alignment="Qt::AlignHCenter">
+<widget class="QLabel" name="labelMask">
+<property name="minimumSize"><size><width>320</width><height>240</height></size></property>
+<property name="maximumSize"><size><width>320</width><height>240</height></size></property>
+<property name="styleSheet"><string>background: #202020; color: white;</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+</widget>
+</item><item>
+<layout class="QGridLayout" name="layoutSliders"><item row="0" column="0">
+<widget class="QLabel" name="titleLowH">
+<property name="text"><string>LowH:</string></property>
+</widget>
+</item><item row="0" column="1">
+<widget class="QSlider" name="sliderLowH">
+<property name="maximum"><number>179</number></property>
+<property name="value"><number>90</number></property>
+<property name="orientation"><enum>Qt::Horizontal</enum></property>
+</widget>
+</item><item row="0" column="2">
+<widget class="QLabel" name="labelLowH">
+<property name="minimumSize"><size><width>30</width><height>0</height></size></property>
+<property name="text"><string>90</string></property>
+</widget>
+</item><item row="1" column="0">
+<widget class="QLabel" name="titleHighH">
+<property name="text"><string>HighH:</string></property>
+</widget>
+</item><item row="1" column="1">
+<widget class="QSlider" name="sliderHighH">
+<property name="maximum"><number>179</number></property>
+<property name="value"><number>130</number></property>
+<property name="orientation"><enum>Qt::Horizontal</enum></property>
+</widget>
+</item><item row="1" column="2">
+<widget class="QLabel" name="labelHighH">
+<property name="minimumSize"><size><width>30</width><height>0</height></size></property>
+<property name="text"><string>130</string></property>
+</widget>
+</item><item row="2" column="0">
+<widget class="QLabel" name="titleLowS">
+<property name="text"><string>LowS:</string></property>
+</widget>
+</item><item row="2" column="1">
+<widget class="QSlider" name="sliderLowS">
+<property name="maximum"><number>255</number></property>
+<property name="value"><number>120</number></property>
+<property name="orientation"><enum>Qt::Horizontal</enum></property>
+</widget>
+</item><item row="2" column="2">
+<widget class="QLabel" name="labelLowS">
+<property name="minimumSize"><size><width>30</width><height>0</height></size></property>
+<property name="text"><string>120</string></property>
+</widget>
+</item><item row="3" column="0">
+<widget class="QLabel" name="titleHighS">
+<property name="text"><string>HighS:</string></property>
+</widget>
+</item><item row="3" column="1">
+<widget class="QSlider" name="sliderHighS">
+<property name="maximum"><number>255</number></property>
+<property name="value"><number>255</number></property>
+<property name="orientation"><enum>Qt::Horizontal</enum></property>
+</widget>
+</item><item row="3" column="2">
+<widget class="QLabel" name="labelHighS">
+<property name="minimumSize"><size><width>30</width><height>0</height></size></property>
+<property name="text"><string>255</string></property>
+</widget>
+</item><item row="4" column="0">
+<widget class="QLabel" name="titleLowV">
+<property name="text"><string>LowV:</string></property>
+</widget>
+</item><item row="4" column="1">
+<widget class="QSlider" name="sliderLowV">
+<property name="maximum"><number>255</number></property>
+<property name="value"><number>50</number></property>
+<property name="orientation"><enum>Qt::Horizontal</enum></property>
+</widget>
+</item><item row="4" column="2">
+<widget class="QLabel" name="labelLowV">
+<property name="minimumSize"><size><width>30</width><height>0</height></size></property>
+<property name="text"><string>50</string></property>
+</widget>
+</item><item row="5" column="0">
+<widget class="QLabel" name="titleHighV">
+<property name="text"><string>HighV:</string></property>
+</widget>
+</item><item row="5" column="1">
+<widget class="QSlider" name="sliderHighV">
+<property name="maximum"><number>255</number></property>
+<property name="value"><number>255</number></property>
+<property name="orientation"><enum>Qt::Horizontal</enum></property>
+</widget>
+</item><item row="5" column="2">
+<widget class="QLabel" name="labelHighV">
+<property name="minimumSize"><size><width>30</width><height>0</height></size></property>
+<property name="text"><string>255</string></property>
+</widget>
+</item></layout>
+</item><item>
+<spacer name="spacer"><property name="orientation"><enum>Qt::Vertical</enum></property></spacer>
+</item></layout>
+</item></layout>
+</widget>
+</widget>
+<resources/>
+<connections/>
+</ui>
